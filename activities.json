@@ -1,0 +1,1335 @@
+[
+ {
+  "id": "u678-s1",
+  "block": "Final Exam Practice: Units 6, 7 & 8",
+  "title": "Unit 6: The future with will / won't",
+  "tag": "Unit 6 - Grammar",
+  "inst": "Read the theory. Then complete the sentences with will or won't.",
+  "theory": "<p><b>A. What do we use will for?</b></p>\n<p>We use <b>will</b> to talk about the future: things we think are going to happen.</p>\n<p><b>Structure:</b> subject + will + base verb</p>\n<ul>\n<li><b>Affirmative:</b> \"Robots will drive the buses.\"</li>\n<li><b>Negative:</b> \"We won't need paper tickets.\" (won't = will not)</li>\n<li><b>Question:</b> \"Will kids ride hoverboards?\"</li>\n<li><b>Short answers:</b> \"Yes, they will.\" / \"No, they won't.\"</li>\n</ul>\n<p><b>B. Common mistakes</b></p>\n<table><tr><th>✗ Wrong</th><th>✓ Right</th></tr>\n<tr><td>✗ People will to fly cars.</td><td>People will fly cars.</td></tr>\n<tr><td>✗ She will goes to the moon.</td><td>She will go to the moon.</td></tr>\n<tr><td>✗ No, they willn't.</td><td>No, they won't.</td></tr></table>\n<p><b>Remember:</b> after will and won't, the verb never changes: no \"to\", no \"-s\", no \"-ed\".</p>",
+  "items": [
+   {
+    "t": "fill",
+    "q": "Soon, cars ___ (fly) over traffic. It will be amazing!",
+    "a": [
+     "will fly"
+    ],
+    "why": "Affirmative: will + base verb (fly).",
+    "id": "s1q1"
+   },
+   {
+    "t": "fill",
+    "q": "Students ___ (carry) heavy books; they'll use tablets.",
+    "a": [
+     "won't carry",
+     "will not carry"
+    ],
+    "why": "They'll use tablets, so this is negative: won't + carry.",
+    "id": "s1q2"
+   },
+   {
+    "t": "fill",
+    "q": "___ people live on Mars one day?",
+    "a": [
+     "Will"
+    ],
+    "why": "Questions start with Will: Will + subject + verb?",
+    "id": "s1q3"
+   },
+   {
+    "t": "fill",
+    "q": "We ___ (use) petrol in flying taxis.",
+    "a": [
+     "won't use",
+     "will not use"
+    ],
+    "why": "Flying taxis won't need petrol: won't + use.",
+    "id": "s1q4"
+   },
+   {
+    "t": "fill",
+    "q": "A: Will trains go faster? B: Yes, they ___ .",
+    "a": [
+     "will"
+    ],
+    "why": "Short affirmative answer: Yes, they will.",
+    "id": "s1q5"
+   },
+   {
+    "t": "fill",
+    "q": "A: Will everyone own a jetpack? B: No, they ___ .",
+    "a": [
+     "won't",
+     "will not"
+    ],
+    "why": "Short negative answer: No, they won't.",
+    "id": "s1q6"
+   },
+   {
+    "t": "fill",
+    "q": "There ___ (be) traffic jams in the sky.",
+    "a": [
+     "will be",
+     "won't be",
+     "will not be"
+    ],
+    "why": "Use will be or won't be. The verb stays as be.",
+    "id": "s1q7"
+   },
+   {
+    "t": "fill",
+    "q": "City buses ___ (drive) without drivers.",
+    "a": [
+     "will drive"
+    ],
+    "why": "Affirmative: will + base verb (drive).",
+    "id": "s1q8"
+   },
+   {
+    "t": "fill",
+    "q": "People ___ (not / need) keys. Doors will open with their fingerprints.",
+    "a": [
+     "won't need",
+     "will not need"
+    ],
+    "why": "(not) means negative: won't + need.",
+    "id": "s1q9"
+   },
+   {
+    "t": "fill",
+    "q": "In 2100, students ___ (study) in virtual classrooms.",
+    "a": [
+     "will study"
+    ],
+    "why": "Affirmative: will + study.",
+    "id": "s1q10"
+   },
+   {
+    "t": "fill",
+    "q": "There ___ (not / be) any paper money. Everybody will pay with their phones.",
+    "a": [
+     "won't be",
+     "will not be"
+    ],
+    "why": "Negative: won't + be.",
+    "id": "s1q11"
+   },
+   {
+    "t": "open",
+    "q": "Complete both gaps: ___ your family ___ (buy) a self-driving pod?",
+    "a": [
+     "Will, buy"
+    ],
+    "why": "Question: Will + subject + base verb (buy).",
+    "id": "s1q12"
+   },
+   {
+    "t": "open",
+    "q": "Make this sentence a question: Flying taxis will replace regular cabs.",
+    "a": [
+     "Will flying taxis replace regular cabs?"
+    ],
+    "why": "Move will to the beginning: Will + flying taxis + replace...?",
+    "id": "s1q13"
+   },
+   {
+    "t": "open",
+    "q": "Now give a short negative answer to that question.",
+    "a": [
+     "No, they won't.",
+     "No, they will not."
+    ],
+    "why": "Short negative answer: No, they won't.",
+    "id": "s1q14"
+   },
+   {
+    "t": "open",
+    "q": "Find the mistake and rewrite: People will to fly cars.",
+    "a": [
+     "People will fly cars."
+    ],
+    "why": "No \"to\" after will.",
+    "id": "s1q15"
+   },
+   {
+    "t": "open",
+    "q": "Find the mistake and rewrite: Will robots drives buses?",
+    "a": [
+     "Will robots drive buses?"
+    ],
+    "why": "After will, the verb has no -s: drive.",
+    "id": "s1q16"
+   },
+   {
+    "t": "open",
+    "q": "Find the mistake and rewrite: A: Will they come? B: No, they willn't.",
+    "a": [
+     "No, they won't.",
+     "A: Will they come? B: No, they won't."
+    ],
+    "why": "The negative of will is won't, not willn't.",
+    "id": "s1q17"
+   },
+   {
+    "t": "open",
+    "q": "Put the words in order: won't / people / cars / old / drive",
+    "a": [
+     "People won't drive old cars."
+    ],
+    "why": "Subject + won't + verb + the rest: People won't drive old cars.",
+    "id": "s1q18"
+   },
+   {
+    "t": "open",
+    "q": "Put the words in order: will / a / you / ride / hoverboard",
+    "a": [
+     "Will you ride a hoverboard?"
+    ],
+    "why": "Questions: Will + subject + verb?",
+    "id": "s1q19"
+   },
+   {
+    "t": "open",
+    "q": "Write three predictions about transport in the year 2100. Use will or won't.",
+    "refl": true,
+    "why": "",
+    "id": "s1q20"
+   }
+  ]
+ },
+ {
+  "id": "u678-s2",
+  "block": "Final Exam Practice: Units 6, 7 & 8",
+  "title": "Unit 6: Future transport and directions",
+  "tag": "Unit 6 - Vocabulary",
+  "inst": "Learn the words, then complete the exercises and the dialogue.",
+  "theory": "<p><b>A. Transport of the future</b></p>\n<ul>\n<li><b>flying car:</b> a car that can go up into the sky</li>\n<li><b>hoverboard:</b> you stand on it and it floats above the ground</li>\n<li><b>jetpack:</b> you wear it on your back and you can fly</li>\n<li><b>space bus:</b> it takes people to the moon and other planets</li>\n<li><b>self-driving pod:</b> it drives by itself, without a driver</li>\n</ul>\n<p><b>B. Giving directions</b></p>\n<table><tr><th>Direction</th><th>Meaning</th></tr>\n<tr><td>go straight on</td><td>continue in the same direction</td></tr>\n<tr><td>turn left / turn right</td><td>go to the left / right side</td></tr>\n<tr><td>go past the bank</td><td>walk by the bank and keep going</td></tr>\n<tr><td>on the corner</td><td>where two streets meet</td></tr>\n<tr><td>next to the cinema</td><td>beside the cinema</td></tr>\n<tr><td>opposite the park</td><td>on the other side of the street, facing the park</td></tr></table>\n<p><b>Remember:</b> \"Go straight on for two blocks. Then turn left. The museum is opposite the pod stop.\"</p>",
+  "items": [
+   {
+    "t": "fill",
+    "q": "You stand on it and it floats above the ground: ___",
+    "a": [
+     "hoverboard"
+    ],
+    "why": "A hoverboard floats above the ground.",
+    "id": "s2q1"
+   },
+   {
+    "t": "fill",
+    "q": "You wear it on your back and you can fly: ___",
+    "a": [
+     "jetpack"
+    ],
+    "why": "A jetpack goes on your back.",
+    "id": "s2q2"
+   },
+   {
+    "t": "fill",
+    "q": "It takes people to the moon and to other planets: ___",
+    "a": [
+     "space bus"
+    ],
+    "why": "A space bus travels to space.",
+    "id": "s2q3"
+   },
+   {
+    "t": "fill",
+    "q": "It drives by itself, without a driver: ___",
+    "a": [
+     "self-driving pod"
+    ],
+    "why": "Self-driving means it drives by itself.",
+    "id": "s2q4"
+   },
+   {
+    "t": "fill",
+    "q": "It is a car that can go up into the sky: ___",
+    "a": [
+     "flying car"
+    ],
+    "why": "A flying car can fly.",
+    "id": "s2q5"
+   },
+   {
+    "t": "mc",
+    "q": "\"Go straight on.\" means...",
+    "o": [
+     "Continue in the same direction.",
+     "Go to the left side.",
+     "It is beside the cinema."
+    ],
+    "a": "Continue in the same direction.",
+    "why": "Straight on = don't turn, keep going.",
+    "id": "s2q6"
+   },
+   {
+    "t": "mc",
+    "q": "\"Turn left.\" means...",
+    "o": [
+     "Walk by the bank and keep going.",
+     "Go to the left side.",
+     "Continue in the same direction."
+    ],
+    "a": "Go to the left side.",
+    "why": "Turn left = go to the left side.",
+    "id": "s2q7"
+   },
+   {
+    "t": "mc",
+    "q": "\"Go past the bank.\" means...",
+    "o": [
+     "Walk by the bank and keep going.",
+     "Go into the bank.",
+     "It is beside the bank."
+    ],
+    "a": "Walk by the bank and keep going.",
+    "why": "Past = you walk by it and don't stop.",
+    "id": "s2q8"
+   },
+   {
+    "t": "mc",
+    "q": "\"It's opposite the park.\" means...",
+    "o": [
+     "It is beside the park.",
+     "It is on the other side of the street, facing the park.",
+     "It is inside the park."
+    ],
+    "a": "It is on the other side of the street, facing the park.",
+    "why": "Opposite = across the street, facing it.",
+    "id": "s2q9"
+   },
+   {
+    "t": "mc",
+    "q": "\"It's next to the cinema.\" means...",
+    "o": [
+     "It is beside the cinema.",
+     "It is far from the cinema.",
+     "It is on the other side of the street."
+    ],
+    "a": "It is beside the cinema.",
+    "why": "Next to = beside.",
+    "id": "s2q10"
+   },
+   {
+    "t": "fill",
+    "q": "Dialogue, gap 1: Go ___ for two blocks.",
+    "a": [
+     "straight on"
+    ],
+    "why": "Go straight on = continue in the same direction.",
+    "id": "s2q11"
+   },
+   {
+    "t": "fill",
+    "q": "Dialogue, gap 2: Then ___ at the corner.",
+    "a": [
+     "turn left"
+    ],
+    "why": "At the corner you turn: turn left.",
+    "id": "s2q12"
+   },
+   {
+    "t": "fill",
+    "q": "Dialogue, gap 3: Go ___ the bank.",
+    "a": [
+     "past"
+    ],
+    "why": "Go past the bank = walk by it and keep going.",
+    "id": "s2q13"
+   },
+   {
+    "t": "fill",
+    "q": "Dialogue, gap 4: The museum is ___ the pod stop.",
+    "a": [
+     "opposite"
+    ],
+    "why": "Opposite = on the other side of the street.",
+    "id": "s2q14"
+   },
+   {
+    "t": "open",
+    "q": "Complete both gaps: Walk ___ the station, and the port is ___ the bank (just across the street).",
+    "a": [
+     "past, opposite"
+    ],
+    "why": "Walk past the station. Across the street = opposite.",
+    "id": "s2q15"
+   },
+   {
+    "t": "open",
+    "q": "Put the words in order: left / at / turn / the / station / space",
+    "a": [
+     "Turn left at the space station."
+    ],
+    "why": "Directions start with the verb: Turn left at...",
+    "id": "s2q16"
+   },
+   {
+    "t": "open",
+    "q": "Put the words in order: straight / go / on / the / to / pod / stop",
+    "a": [
+     "Go straight on to the pod stop."
+    ],
+    "why": "Go straight on + to + the place.",
+    "id": "s2q17"
+   },
+   {
+    "t": "open",
+    "q": "Put the words in order: opposite / the / is / museum / the / launchpad",
+    "a": [
+     "The museum is opposite the launchpad.",
+     "The launchpad is opposite the museum."
+    ],
+    "why": "Place + is opposite + place.",
+    "id": "s2q18"
+   },
+   {
+    "t": "open",
+    "q": "Write a question with Will for your classmate about travelling by space bus, and answer it affirmatively.",
+    "refl": true,
+    "why": "",
+    "id": "s2q19"
+   }
+  ],
+  "dialogue": {
+   "box": [
+    "straight on",
+    "turn left",
+    "past",
+    "opposite"
+   ],
+   "lines": [
+    [
+     "A",
+     "Excuse me, how do I get to the space museum?"
+    ],
+    [
+     "B",
+     "It's easy! Go {1} for two blocks. Then {2} at the corner. Go {3} the bank, and the museum is {4} the pod stop."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "u678-s3",
+  "block": "Final Exam Practice: Units 6, 7 & 8",
+  "title": "Unit 7: Be made of, materials and instruments",
+  "tag": "Unit 7 - Grammar",
+  "inst": "Read the theory. Then say what things are made of.",
+  "theory": "<p><b>A. Be made of</b></p>\n<p>We use <b>be made of</b> to say what material something is.</p>\n<p><b>Structure:</b> subject + is / are + made of + material</p>\n<ul>\n<li><b>One thing:</b> \"This flute is made of metal.\"</li>\n<li><b>Many things:</b> \"Those drumsticks are made of wood.\"</li>\n<li><b>Negative:</b> \"They aren't made of glass.\"</li>\n<li><b>Question:</b> \"Is this guitar made of wood?\"</li>\n</ul>\n<p><b>Remember:</b> one thing → is made of; two or more things → are made of.</p>\n<p><b>B. Materials</b></p>\n<p>wood · metal · plastic · glass · rubber · paper · leather</p>\n<p><b>C. Instruments</b></p>\n<table><tr><th>Group</th><th>Instruments</th></tr>\n<tr><td>String</td><td>guitar, violin</td></tr>\n<tr><td>Percussion</td><td>drum</td></tr>\n<tr><td>Wind</td><td>flute, trumpet</td></tr>\n<tr><td>Keyboard</td><td>piano</td></tr></table>",
+  "items": [
+   {
+    "t": "mc",
+    "q": "This guitar ___ wood.",
+    "o": [
+     "is made of",
+     "are made of"
+    ],
+    "a": "is made of",
+    "why": "One guitar: is made of.",
+    "id": "s3q1"
+   },
+   {
+    "t": "mc",
+    "q": "Those shakers ___ plastic.",
+    "o": [
+     "is made of",
+     "are made of"
+    ],
+    "a": "are made of",
+    "why": "Many shakers: are made of.",
+    "id": "s3q2"
+   },
+   {
+    "t": "mc",
+    "q": "That trumpet ___ metal.",
+    "o": [
+     "is made of",
+     "are made of"
+    ],
+    "a": "is made of",
+    "why": "One trumpet: is made of.",
+    "id": "s3q3"
+   },
+   {
+    "t": "mc",
+    "q": "These piano keys ___ plastic.",
+    "o": [
+     "is made of",
+     "are made of"
+    ],
+    "a": "are made of",
+    "why": "Many keys: are made of.",
+    "id": "s3q4"
+   },
+   {
+    "t": "mc",
+    "q": "A guitar is a ___ instrument.",
+    "o": [
+     "string",
+     "percussion",
+     "wind",
+     "keyboard"
+    ],
+    "a": "string",
+    "why": "A guitar has strings.",
+    "id": "s3q5"
+   },
+   {
+    "t": "mc",
+    "q": "A drum is a ___ instrument.",
+    "o": [
+     "string",
+     "percussion",
+     "wind",
+     "keyboard"
+    ],
+    "a": "percussion",
+    "why": "You hit a drum: percussion.",
+    "id": "s3q6"
+   },
+   {
+    "t": "mc",
+    "q": "A flute is a ___ instrument.",
+    "o": [
+     "string",
+     "percussion",
+     "wind",
+     "keyboard"
+    ],
+    "a": "wind",
+    "why": "You blow into a flute: wind.",
+    "id": "s3q7"
+   },
+   {
+    "t": "mc",
+    "q": "A violin is a ___ instrument.",
+    "o": [
+     "string",
+     "percussion",
+     "wind",
+     "keyboard"
+    ],
+    "a": "string",
+    "why": "A violin has strings.",
+    "id": "s3q8"
+   },
+   {
+    "t": "mc",
+    "q": "A piano is a ___ instrument.",
+    "o": [
+     "string",
+     "percussion",
+     "wind",
+     "keyboard"
+    ],
+    "a": "keyboard",
+    "why": "A piano has keys: keyboard.",
+    "id": "s3q9"
+   },
+   {
+    "t": "mc",
+    "q": "A trumpet is a ___ instrument.",
+    "o": [
+     "string",
+     "percussion",
+     "wind",
+     "keyboard"
+    ],
+    "a": "wind",
+    "why": "You blow into a trumpet: wind.",
+    "id": "s3q10"
+   },
+   {
+    "t": "fill",
+    "q": "A window ___ .",
+    "a": [
+     "is made of glass"
+    ],
+    "why": "One window: is made of + glass.",
+    "id": "s3q11"
+   },
+   {
+    "t": "fill",
+    "q": "Car tyres ___ .",
+    "a": [
+     "are made of rubber"
+    ],
+    "why": "Many tyres: are made of + rubber.",
+    "id": "s3q12"
+   },
+   {
+    "t": "fill",
+    "q": "An envelope ___ .",
+    "a": [
+     "is made of paper"
+    ],
+    "why": "One envelope: is made of + paper.",
+    "id": "s3q13"
+   },
+   {
+    "t": "fill",
+    "q": "A saucepan ___ .",
+    "a": [
+     "is made of metal"
+    ],
+    "why": "One saucepan: is made of + metal.",
+    "id": "s3q14"
+   },
+   {
+    "t": "fill",
+    "q": "These maracas ___ plastic.",
+    "a": [
+     "are made of"
+    ],
+    "why": "Many maracas: are made of.",
+    "id": "s3q15"
+   },
+   {
+    "t": "fill",
+    "q": "Those bottle caps ___ glass; they are plastic.",
+    "a": [
+     "aren't made of",
+     "are not made of"
+    ],
+    "why": "They are plastic, so negative: aren't made of.",
+    "id": "s3q16"
+   },
+   {
+    "t": "open",
+    "q": "Rewrite in the negative: This trumpet is made of metal.",
+    "a": [
+     "This trumpet isn't made of metal.",
+     "This trumpet is not made of metal."
+    ],
+    "why": "Negative: isn't made of.",
+    "id": "s3q17"
+   },
+   {
+    "t": "open",
+    "q": "Rewrite as a question: Those cymbals are made of metal.",
+    "a": [
+     "Are those cymbals made of metal?"
+    ],
+    "why": "Question: Are + subject + made of...?",
+    "id": "s3q18"
+   },
+   {
+    "t": "open",
+    "q": "Find the mistake and rewrite: The drum sticks is made of wood.",
+    "a": [
+     "The drum sticks are made of wood.",
+     "The drumsticks are made of wood."
+    ],
+    "why": "Drumsticks are many things: are made of.",
+    "id": "s3q19"
+   },
+   {
+    "t": "open",
+    "q": "Find the mistake and rewrite: Are this flute made of metal?",
+    "a": [
+     "Is this flute made of metal?"
+    ],
+    "why": "One flute: Is ... made of?",
+    "id": "s3q20"
+   },
+   {
+    "t": "open",
+    "q": "Reading: What is Sam's guitar made of?",
+    "a": [
+     "It is made of wood.",
+     "Sam's guitar is made of wood.",
+     "His guitar is made of wood.",
+     "wood",
+     "It's made of wood"
+    ],
+    "why": "Read again: his guitar is made of wood.",
+    "id": "s3q21"
+   },
+   {
+    "t": "open",
+    "q": "Reading: Are Ben's drumsticks made of metal?",
+    "a": [
+     "No, they aren't.",
+     "No, they aren't. They are made of wood.",
+     "No, they are made of wood.",
+     "No, they aren't made of metal."
+    ],
+    "why": "The drumsticks are made of wood, so: No, they aren't.",
+    "id": "s3q22"
+   },
+   {
+    "t": "open",
+    "q": "Reading: Is anybody in the music room?",
+    "a": [
+     "No, nobody is.",
+     "No, there isn't anybody.",
+     "No, there isn't.",
+     "No, nobody is in the music room."
+    ],
+    "why": "The text says: nobody is in the music room.",
+    "id": "s3q23"
+   },
+   {
+    "t": "open",
+    "q": "Write three sentences about things you have at home. Use is / are made of.",
+    "refl": true,
+    "why": "",
+    "id": "s3q24"
+   }
+  ],
+  "dialogue": {
+   "lines": [
+    [
+     "Reading",
+     "Sam plays in a band. He plays the guitar. His guitar is made of wood. His brother Ben plays the drums. The drums are made of metal and plastic, and the drumsticks are made of wood. Today nobody is in the music room, so the boys are practising at home."
+    ]
+   ]
+  }
+ },
+ {
+  "id": "u678-s4",
+  "block": "Final Exam Practice: Units 6, 7 & 8",
+  "title": "Unit 7: Somebody, anything, nobody...",
+  "tag": "Unit 7 - Grammar",
+  "inst": "Read the table. Then choose the correct pronoun.",
+  "theory": "<p><b>A. Indefinite pronouns</b></p>\n<table><tr><th></th><th>People</th><th>Things</th></tr>\n<tr><td>Affirmative (+)</td><td>somebody / someone</td><td>something</td></tr>\n<tr><td>Questions (?) and negatives (–)</td><td>anybody / anyone</td><td>anything</td></tr>\n<tr><td>Negative meaning, affirmative verb</td><td>nobody / no one</td><td>nothing</td></tr></table>\n<ul>\n<li>\"Somebody is singing in the studio.\"</li>\n<li>\"Is there anything in the box?\"</li>\n<li>\"I don't have anything made of metal.\"</li>\n<li>\"Nobody is in the garage.\"</li>\n</ul>\n<p><b>B. Two negatives? No!</b></p>\n<table><tr><th>✗ Wrong</th><th>✓ Right</th></tr>\n<tr><td>✗ I don't see nobody.</td><td>I don't see anybody. / I see nobody.</td></tr>\n<tr><td>✗ There isn't nothing here.</td><td>There isn't anything here. / There is nothing here.</td></tr></table>\n<p><b>Remember:</b> nobody and nothing are already negative. Don't use them with don't, isn't or can't.</p>",
+  "items": [
+   {
+    "t": "mc",
+    "q": "I can hear a noise in the box. There is ___ inside it.",
+    "o": [
+     "somebody",
+     "something"
+    ],
+    "a": "something",
+    "why": "A noise in a box: a thing, so something.",
+    "id": "s4q1"
+   },
+   {
+    "t": "mc",
+    "q": "I don't have ___ made of metal.",
+    "o": [
+     "anything",
+     "nothing"
+    ],
+    "a": "anything",
+    "why": "With don't (negative) we use anything.",
+    "id": "s4q2"
+   },
+   {
+    "t": "mc",
+    "q": "___ is playing the drums right now.",
+    "o": [
+     "Nobody",
+     "Anybody"
+    ],
+    "a": "Nobody",
+    "why": "Affirmative verb (is) with negative meaning: Nobody.",
+    "id": "s4q3"
+   },
+   {
+    "t": "mc",
+    "q": "Is ___ using the violin?",
+    "o": [
+     "anybody",
+     "something"
+    ],
+    "a": "anybody",
+    "why": "Question about a person: anybody.",
+    "id": "s4q4"
+   },
+   {
+    "t": "mc",
+    "q": "She didn't buy ___ made of glass.",
+    "o": [
+     "something",
+     "anything"
+    ],
+    "a": "anything",
+    "why": "With didn't (negative) we use anything.",
+    "id": "s4q5"
+   },
+   {
+    "t": "mc",
+    "q": "___ left a flute on the chair.",
+    "o": [
+     "Someone",
+     "Anything"
+    ],
+    "a": "Someone",
+    "why": "A person left it, affirmative: Someone.",
+    "id": "s4q6"
+   },
+   {
+    "t": "mc",
+    "q": "There is ___ in my bag. It's empty!",
+    "o": [
+     "nothing",
+     "anything"
+    ],
+    "a": "nothing",
+    "why": "It's empty and the verb is affirmative (is): nothing.",
+    "id": "s4q7"
+   },
+   {
+    "t": "mc",
+    "q": "I can't find ___.",
+    "o": [
+     "nobody",
+     "anybody"
+    ],
+    "a": "anybody",
+    "why": "Can't is already negative: anybody.",
+    "id": "s4q8"
+   },
+   {
+    "t": "mc",
+    "q": "I'm hungry. I want ___ to eat.",
+    "o": [
+     "something",
+     "anything"
+    ],
+    "a": "something",
+    "why": "Affirmative sentence: something.",
+    "id": "s4q9"
+   },
+   {
+    "t": "mc",
+    "q": "There isn't ___ interesting on TV.",
+    "o": [
+     "something",
+     "anything"
+    ],
+    "a": "anything",
+    "why": "Isn't is negative: anything.",
+    "id": "s4q10"
+   },
+   {
+    "t": "fill",
+    "q": "Is there ___ in the instrument case? It feels empty!",
+    "a": [
+     "anything"
+    ],
+    "why": "Question about a thing: anything.",
+    "id": "s4q11"
+   },
+   {
+    "t": "fill",
+    "q": "___ knocked on the music studio door, so I opened it.",
+    "a": [
+     "Somebody",
+     "Someone"
+    ],
+    "why": "A person, affirmative: Somebody / Someone.",
+    "id": "s4q12"
+   },
+   {
+    "t": "fill",
+    "q": "I can't see ___ on the stage right now.",
+    "a": [
+     "anybody",
+     "anyone"
+    ],
+    "why": "Can't is negative, person: anybody / anyone.",
+    "id": "s4q13"
+   },
+   {
+    "t": "open",
+    "q": "Find the mistake and rewrite: I don't see nobody in the classroom.",
+    "a": [
+     "I don't see anybody in the classroom.",
+     "I don't see anyone in the classroom.",
+     "I see nobody in the classroom."
+    ],
+    "why": "Only one negative: don't + anybody, or nobody alone.",
+    "id": "s4q14"
+   },
+   {
+    "t": "open",
+    "q": "Change it so it refers to a person: Something is calling you on the phone.",
+    "a": [
+     "Somebody is calling you on the phone.",
+     "Someone is calling you on the phone."
+    ],
+    "why": "For people: somebody / someone.",
+    "id": "s4q15"
+   },
+   {
+    "t": "open",
+    "q": "Find the mistake and rewrite: There isn't nothing made of rubber here.",
+    "a": [
+     "There isn't anything made of rubber here.",
+     "There is nothing made of rubber here."
+    ],
+    "why": "Only one negative: isn't + anything, or is + nothing.",
+    "id": "s4q16"
+   },
+   {
+    "t": "open",
+    "q": "Rewrite using nobody: Somebody is in the garage.",
+    "a": [
+     "Nobody is in the garage.",
+     "No one is in the garage."
+    ],
+    "why": "Nobody + affirmative verb (is).",
+    "id": "s4q17"
+   },
+   {
+    "t": "open",
+    "q": "Rewrite as a question: There is something in the box.",
+    "a": [
+     "Is there anything in the box?"
+    ],
+    "why": "In questions, something changes to anything.",
+    "id": "s4q18"
+   },
+   {
+    "t": "open",
+    "q": "Rewrite in the negative: I saw somebody in the studio.",
+    "a": [
+     "I didn't see anybody in the studio.",
+     "I didn't see anyone in the studio.",
+     "I saw nobody in the studio."
+    ],
+    "why": "Negative: didn't see + anybody.",
+    "id": "s4q19"
+   }
+  ]
+ },
+ {
+  "id": "u678-s5",
+  "block": "Final Exam Practice: Units 6, 7 & 8",
+  "title": "Unit 8: Video games and past participles",
+  "tag": "Unit 8 - Vocabulary",
+  "inst": "Learn the words and the past participles. Then complete.",
+  "theory": "<p><b>A. Video games vocabulary</b></p>\n<ul>\n<li><b>controller:</b> you hold it with both hands and press buttons</li>\n<li><b>headset:</b> you wear it on your head to hear the game and talk</li>\n<li><b>console:</b> the machine you connect to the TV to play</li>\n<li><b>screen:</b> you look at it to see the game</li>\n<li><b>keyboard:</b> you type with it on a computer</li>\n<li><b>mouse:</b> you move it with your hand to click</li>\n<li><b>joystick:</b> a lever you move in different directions</li>\n</ul>\n<p><b>B. Irregular past participles</b></p>\n<table><tr><th>Verb</th><th>Past</th><th>Past participle</th></tr>\n<tr><td>be</td><td>was / were</td><td><b>been</b></td></tr>\n<tr><td>go</td><td>went</td><td><b>gone</b></td></tr>\n<tr><td>write</td><td>wrote</td><td><b>written</b></td></tr>\n<tr><td>take</td><td>took</td><td><b>taken</b></td></tr>\n<tr><td>do</td><td>did</td><td><b>done</b></td></tr>\n<tr><td>see</td><td>saw</td><td><b>seen</b></td></tr>\n<tr><td>draw</td><td>drew</td><td><b>drawn</b></td></tr>\n<tr><td>run</td><td>ran</td><td><b>run</b></td></tr>\n<tr><td>break</td><td>broke</td><td><b>broken</b></td></tr>\n<tr><td>eat</td><td>ate</td><td><b>eaten</b></td></tr></table>\n<p><b>Remember:</b> the past participle is the third column. Don't confuse it with the past: \"I have seen\", not \"I have saw\".</p>",
+  "items": [
+   {
+    "t": "fill",
+    "q": "You wear it on your head to hear the game and talk to your friends: ___",
+    "a": [
+     "headset"
+    ],
+    "why": "Head + set: you wear it on your head.",
+    "id": "s5q1"
+   },
+   {
+    "t": "fill",
+    "q": "You hold it with both hands and press buttons: ___",
+    "a": [
+     "controller"
+    ],
+    "why": "You control the game with a controller.",
+    "id": "s5q2"
+   },
+   {
+    "t": "fill",
+    "q": "You connect this machine to the TV to play games: ___",
+    "a": [
+     "console"
+    ],
+    "why": "A console connects to the TV.",
+    "id": "s5q3"
+   },
+   {
+    "t": "fill",
+    "q": "You look at it to see the game: ___",
+    "a": [
+     "screen"
+    ],
+    "why": "You see the game on the screen.",
+    "id": "s5q4"
+   },
+   {
+    "t": "fill",
+    "q": "You type with it on a computer: ___",
+    "a": [
+     "keyboard"
+    ],
+    "why": "You type on a keyboard.",
+    "id": "s5q5"
+   },
+   {
+    "t": "fill",
+    "q": "You move it with your hand to click on a computer: ___",
+    "a": [
+     "mouse"
+    ],
+    "why": "You click with a mouse.",
+    "id": "s5q6"
+   },
+   {
+    "t": "fill",
+    "q": "It is a lever that you move in different directions to control a game: ___",
+    "a": [
+     "joystick"
+    ],
+    "why": "A joystick is a lever.",
+    "id": "s5q7"
+   },
+   {
+    "t": "fill",
+    "q": "be → ___",
+    "a": [
+     "been"
+    ],
+    "why": "be, was/were, been.",
+    "id": "s5q8"
+   },
+   {
+    "t": "fill",
+    "q": "go → ___",
+    "a": [
+     "gone"
+    ],
+    "why": "go, went, gone.",
+    "id": "s5q9"
+   },
+   {
+    "t": "fill",
+    "q": "write → ___",
+    "a": [
+     "written"
+    ],
+    "why": "write, wrote, written.",
+    "id": "s5q10"
+   },
+   {
+    "t": "fill",
+    "q": "take → ___",
+    "a": [
+     "taken"
+    ],
+    "why": "take, took, taken.",
+    "id": "s5q11"
+   },
+   {
+    "t": "fill",
+    "q": "do → ___",
+    "a": [
+     "done"
+    ],
+    "why": "do, did, done.",
+    "id": "s5q12"
+   },
+   {
+    "t": "fill",
+    "q": "see → ___",
+    "a": [
+     "seen"
+    ],
+    "why": "see, saw, seen.",
+    "id": "s5q13"
+   },
+   {
+    "t": "fill",
+    "q": "draw → ___",
+    "a": [
+     "drawn"
+    ],
+    "why": "draw, drew, drawn.",
+    "id": "s5q14"
+   },
+   {
+    "t": "fill",
+    "q": "run → ___",
+    "a": [
+     "run"
+    ],
+    "why": "run, ran, run: the participle is the same as the verb.",
+    "id": "s5q15"
+   },
+   {
+    "t": "fill",
+    "q": "break → ___",
+    "a": [
+     "broken"
+    ],
+    "why": "break, broke, broken.",
+    "id": "s5q16"
+   },
+   {
+    "t": "fill",
+    "q": "eat → ___",
+    "a": [
+     "eaten"
+    ],
+    "why": "eat, ate, eaten.",
+    "id": "s5q17"
+   }
+  ]
+ },
+ {
+  "id": "u678-s6",
+  "block": "Final Exam Practice: Units 6, 7 & 8",
+  "title": "Unit 8: The Present Perfect",
+  "tag": "Unit 8 - Grammar",
+  "inst": "Read the theory. Then complete and write sentences in the Present Perfect.",
+  "theory": "<p><b>A. Present Perfect</b></p>\n<p>We use it to talk about experiences and things that happened before now.</p>\n<p><b>Structure:</b> subject + have / has + past participle</p>\n<ul>\n<li><b>I / you / we / they:</b> \"I have played that level twice.\"</li>\n<li><b>he / she / it:</b> \"Mia has written a review.\"</li>\n<li><b>Negative:</b> \"He hasn't finished the quest yet.\" (hasn't = has not, haven't = have not)</li>\n</ul>\n<p><b>B. Common mistakes</b></p>\n<table><tr><th>✗ Wrong</th><th>✓ Right</th></tr>\n<tr><td>✗ She have eaten pizza.</td><td>She has eaten pizza.</td></tr>\n<tr><td>✗ I haven't saw that screen.</td><td>I haven't seen that screen.</td></tr>\n<tr><td>✗ We have wrote a story.</td><td>We have written a story.</td></tr></table>\n<p><b>Remember:</b> \"Pablo has gone to the gaming centre\" means he is there now. \"Pablo has been to the gaming centre\" means he went and came back.</p>",
+  "items": [
+   {
+    "t": "fill",
+    "q": "I ___ (play) this game three times.",
+    "a": [
+     "have played"
+    ],
+    "why": "I + have + played.",
+    "id": "s6q1"
+   },
+   {
+    "t": "fill",
+    "q": "Anna ___ (not / finish) the level yet.",
+    "a": [
+     "hasn't finished",
+     "has not finished"
+    ],
+    "why": "Anna (she) + hasn't + finished.",
+    "id": "s6q2"
+   },
+   {
+    "t": "fill",
+    "q": "My brothers ___ (break) the controller. They're sad.",
+    "a": [
+     "have broken"
+    ],
+    "why": "They + have + broken.",
+    "id": "s6q3"
+   },
+   {
+    "t": "fill",
+    "q": "He ___ (not / eat) lunch. He's hungry.",
+    "a": [
+     "hasn't eaten",
+     "has not eaten"
+    ],
+    "why": "He + hasn't + eaten.",
+    "id": "s6q4"
+   },
+   {
+    "t": "fill",
+    "q": "We ___ (see) the new console in the shop.",
+    "a": [
+     "have seen"
+    ],
+    "why": "We + have + seen.",
+    "id": "s6q5"
+   },
+   {
+    "t": "fill",
+    "q": "I ___ (not / do) my homework yet.",
+    "a": [
+     "haven't done",
+     "have not done"
+    ],
+    "why": "I + haven't + done.",
+    "id": "s6q6"
+   },
+   {
+    "t": "fill",
+    "q": "Pablo ___ (go) to the gaming centre. He isn't here.",
+    "a": [
+     "has gone"
+    ],
+    "why": "He isn't here, so: has gone.",
+    "id": "s6q7"
+   },
+   {
+    "t": "fill",
+    "q": "They ___ (write) a guide for the game.",
+    "a": [
+     "have written"
+    ],
+    "why": "They + have + written.",
+    "id": "s6q8"
+   },
+   {
+    "t": "fill",
+    "q": "Leo ___ (break) his new gaming controller.",
+    "a": [
+     "has broken",
+     "hasn't broken",
+     "has not broken"
+    ],
+    "why": "Leo (he) + has + broken.",
+    "id": "s6q9"
+   },
+   {
+    "t": "fill",
+    "q": "Mia ___ (write) a review about the console.",
+    "a": [
+     "has written",
+     "hasn't written",
+     "has not written"
+    ],
+    "why": "Mia (she) + has + written.",
+    "id": "s6q10"
+   },
+   {
+    "t": "open",
+    "q": "Write in the Present Perfect (+): Tom / take / great screenshots / on his console",
+    "a": [
+     "Tom has taken great screenshots on his console."
+    ],
+    "why": "Tom + has + taken.",
+    "id": "s6q11"
+   },
+   {
+    "t": "open",
+    "q": "Write in the Present Perfect (–): I / do / my homework / yet",
+    "a": [
+     "I haven't done my homework yet."
+    ],
+    "why": "I + haven't + done ... yet.",
+    "id": "s6q12"
+   },
+   {
+    "t": "open",
+    "q": "Write in the Present Perfect (+): We / be / to the gaming tournament / this year",
+    "a": [
+     "We have been to the gaming tournament this year."
+    ],
+    "why": "We + have + been.",
+    "id": "s6q13"
+   },
+   {
+    "t": "open",
+    "q": "Write in the Present Perfect (–): Sara / go / to bed / because she's using her headset",
+    "a": [
+     "Sara hasn't gone to bed because she's using her headset."
+    ],
+    "why": "Sara + hasn't + gone.",
+    "id": "s6q14"
+   },
+   {
+    "t": "open",
+    "q": "Write in the Present Perfect (+): Lucas / draw / a map / and / eat / a snack",
+    "a": [
+     "Lucas has drawn a map and eaten a snack.",
+     "Lucas has drawn a map and has eaten a snack."
+    ],
+    "why": "Lucas + has + drawn ... and eaten.",
+    "id": "s6q15"
+   },
+   {
+    "t": "open",
+    "q": "Find the mistake and rewrite: She have eaten pizza.",
+    "a": [
+     "She has eaten pizza."
+    ],
+    "why": "She takes has.",
+    "id": "s6q16"
+   },
+   {
+    "t": "open",
+    "q": "Find the mistake and rewrite: I haven't saw that screen.",
+    "a": [
+     "I haven't seen that screen."
+    ],
+    "why": "Participle of see: seen.",
+    "id": "s6q17"
+   },
+   {
+    "t": "open",
+    "q": "Find the mistake and rewrite: He hasn't went to school.",
+    "a": [
+     "He hasn't gone to school."
+    ],
+    "why": "Participle of go: gone.",
+    "id": "s6q18"
+   },
+   {
+    "t": "open",
+    "q": "Find the mistake and rewrite: They has broken the mouse.",
+    "a": [
+     "They have broken the mouse."
+    ],
+    "why": "They takes have.",
+    "id": "s6q19"
+   },
+   {
+    "t": "open",
+    "q": "Find the mistake and rewrite: Lucy haven't run today.",
+    "a": [
+     "Lucy hasn't run today."
+    ],
+    "why": "Lucy (she) takes hasn't.",
+    "id": "s6q20"
+   },
+   {
+    "t": "open",
+    "q": "Write four sentences about what you have and haven't done this week. Use have / has / haven't / hasn't.",
+    "refl": true,
+    "why": "",
+    "id": "s6q21"
+   }
+  ]
+ },
+ {
+  "id": "u678-s7",
+  "block": "Final Exam Practice: Units 6, 7 & 8",
+  "title": "Mixed review: Units 6, 7 & 8",
+  "tag": "Units 6-8 - Review",
+  "inst": "Last practice before the exam! Use everything you learned.",
+  "theory": "<p><b>Quick summary</b></p>\n<ul>\n<li><b>Future:</b> will / won't + base verb. \"Robots will clean the streets.\"</li>\n<li><b>Materials:</b> is / are made of. \"Is your phone made of plastic?\"</li>\n<li><b>Pronouns:</b> some- (+), any- (? and –), no- (negative meaning).</li>\n<li><b>Present Perfect:</b> have / has + past participle. \"Leo hasn't taken his console.\"</li>\n</ul>\n<p><b>Remember:</b> the final exam is on Friday, 4 December. Good luck!</p>",
+  "items": [
+   {
+    "t": "fill",
+    "q": "Robots ___ (clean) the streets in the future.",
+    "a": [
+     "will clean"
+    ],
+    "why": "Future: will + clean.",
+    "id": "s7q1"
+   },
+   {
+    "t": "fill",
+    "q": "Is your phone ___ plastic?",
+    "a": [
+     "made of"
+    ],
+    "why": "Is ... made of + material?",
+    "id": "s7q2"
+   },
+   {
+    "t": "mc",
+    "q": "I haven't seen ___ in the room.",
+    "o": [
+     "somebody",
+     "anybody"
+    ],
+    "a": "anybody",
+    "why": "Haven't is negative: anybody.",
+    "id": "s7q3"
+   },
+   {
+    "t": "open",
+    "q": "Put the words in order: hoverboards / ride / won't / people / old",
+    "a": [
+     "People won't ride old hoverboards."
+    ],
+    "why": "Subject + won't + verb + the rest.",
+    "id": "s7q4"
+   },
+   {
+    "t": "fill",
+    "q": "Leo ___ (not / take) his console to school.",
+    "a": [
+     "hasn't taken",
+     "has not taken"
+    ],
+    "why": "Leo + hasn't + taken.",
+    "id": "s7q5"
+   },
+   {
+    "t": "fill",
+    "q": "A: Will we need paper tickets? B: No, we ___ .",
+    "a": [
+     "won't",
+     "will not"
+    ],
+    "why": "Short negative answer: No, we won't.",
+    "id": "s7q6"
+   }
+  ]
+ }
+]
