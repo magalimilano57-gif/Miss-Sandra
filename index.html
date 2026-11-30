@@ -579,7 +579,7 @@ function viewTeach(){
 const okImg=s=>/^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(s||'');
 const actTitle=id=>BLOCKS.find(b=>b.id===id)?.title||ACTS.find(a=>a.id===id)?.title||(id==='general'?'General upload':id);
 function upBtn(id,t){return `<button class="s" data-del="${esc(id)}" style="padding:2px 8px;font-size:14.33px">${t}</button>`}
-const WA='5491163667870';
+const WA='5491136083923';
 const plain=h=>String(h||'').replace(/<br\s*\/?>/gi,' ').replace(/<[^>]+>/g,'').replace(/&amp;/g,'&').replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/\s+/g,' ').trim();
 const wt=s=>String(s==null?'':s).replace(/[\u2018\u2019\u00B4\u2032`]/g,"'").replace(/[\u201C\u201D]/g,'"').replace(/[\u2013\u2014]/g,'-').replace(/\uFFFD/g,'').replace(/\s+/g,' ').trim();
 // Mensaje para WhatsApp: solo texto ASCII + *negritas*, sin emojis. Muestra primero el resultado del PRIMER intento
